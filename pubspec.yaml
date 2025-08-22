@@ -1,0 +1,43 @@
+name: saurqv
+description: A new Flutter project.
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # UI
+  cupertino_icons: ^1.0.8
+  glassmorphism: ^3.0.0   # for glass effect
+
+  # Audio
+  audioplayers: ^6.0.0
+  just_audio: ^0.9.39
+  just_audio_background: ^0.0.1-beta.12
+  audio_video_progress_bar: ^2.0.1  # seek bar with time labels
+
+  # File access
+  file_picker: ^8.0.0
+  path: ^1.8.3
+  universal_io: ^2.0.4
+
+  # Local storage (favorites)
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  # Permissions
+  permission_handler: ^11.3.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0
+
+flutter:
+  uses-material-design: true
